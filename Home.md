@@ -8,7 +8,7 @@ For this project, I interfaced with a TTP223B capacitive touch sensor board. I u
 * TTP223 Capacitive Touch Sensor Board
 
 ## Demo
-View the demo on YouTube.
+[View the demo on YouTube](https://youtu.be/fGiyODrwqqg).
 
 ## Wiring
 | Arduino (ATmega328P) | TTP223B            |
